@@ -18,7 +18,7 @@ def calculate_stack_distance(reader, include_cold_miss_flag=False):
 
     time = 0
     for req in reader:
-        obj_id = req.id
+        obj_id = req.obj_id
 
         if obj_id not in last_time:
             if include_cold_miss_flag:
