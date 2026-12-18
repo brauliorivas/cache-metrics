@@ -1,0 +1,85 @@
+Comparison Report
+Trace: msr_usr_1
+=================
+
+1) Stack Distance Summary Comparison
+  - max: NORMAL is 0.12% lower than SHUFFLED (normal=6290661.000000, shuffled=6297911.000000).
+  - min: NORMAL is 0.00% lower than SHUFFLED (normal=1.000000, shuffled=1.000000).
+  - q1: NORMAL is 70.25% higher than SHUFFLED (normal=20857.000000, shuffled=12251.000000).
+  - q2: NORMAL is 51.54% higher than SHUFFLED (normal=38052.000000, shuffled=25111.000000).
+  - q3: NORMAL is 3.68% higher than SHUFFLED (normal=39768.000000, shuffled=38356.000000).
+  - skewness: NORMAL is 0.28% lower than SHUFFLED (normal=3.565869, shuffled=3.575888).
+
+2) Working Set Summary Comparison
+  ws_size=0.10%
+    - max: NORMAL is 0.00% lower than SHUFFLED (normal=6298.000000, shuffled=6298.000000).
+    - min: NORMAL is 46.05% lower than SHUFFLED (normal=3113.000000, shuffled=5770.000000).
+    - q1: NORMAL is 6.12% higher than SHUFFLED (normal=6246.000000, shuffled=5886.000000).
+    - q2: NORMAL is 0.02% higher than SHUFFLED (normal=6289.000000, shuffled=6288.000000).
+    - q3: NORMAL is 0.05% higher than SHUFFLED (normal=6296.000000, shuffled=6293.000000).
+    - skewness: NORMAL is 437.13% higher than SHUFFLED (normal=-3.596232, shuffled=-0.669528).
+  ws_size=1.00%
+    - max: NORMAL is 0.12% higher than SHUFFLED (normal=62956.000000, shuffled=62878.000000).
+    - min: NORMAL is 0.00% higher than SHUFFLED (normal=31805.000000, shuffled=31804.000000).
+    - q1: NORMAL is 16.81% higher than SHUFFLED (normal=39662.000000, shuffled=33955.000000).
+    - q2: NORMAL is 1.08% lower than SHUFFLED (normal=62043.000000, shuffled=62722.000000).
+    - q3: NORMAL is 0.26% lower than SHUFFLED (normal=62651.000000, shuffled=62816.000000).
+    - skewness: NORMAL is 8.58% lower than SHUFFLED (normal=-0.734266, shuffled=-0.803158).
+  ws_size=10.00%
+    - max: NORMAL is 0.03% lower than SHUFFLED (normal=626449.000000, shuffled=626662.000000).
+    - min: NORMAL is 3.72% lower than SHUFFLED (normal=45863.000000, shuffled=47637.000000).
+    - q1: NORMAL is 30.95% lower than SHUFFLED (normal=62142.000000, shuffled=89995.000000).
+    - q2: NORMAL is 0.21% lower than SHUFFLED (normal=619896.000000, shuffled=621203.000000).
+    - q3: NORMAL is 0.15% lower than SHUFFLED (normal=624356.000000, shuffled=625277.000000).
+    - skewness: NORMAL is 0.08% lower than SHUFFLED (normal=-0.717336, shuffled=-0.717941).
+
+3) Miss Ratio (req_miss_ratio) Comparison
+  - cache_size=1.00%, policy=ARC: NORMAL is 1.79% lower than SHUFFLED (normal=0.653304, shuffled=0.665241).
+  - cache_size=1.00%, policy=LIRS: NORMAL is 1.19% lower than SHUFFLED (normal=0.651308, shuffled=0.659163).
+  - cache_size=1.00%, policy=Random: NORMAL is 1.76% lower than SHUFFLED (normal=0.672632, shuffled=0.684698).
+  - cache_size=1.00%, policy=SLRU: NORMAL is 1.55% lower than SHUFFLED (normal=0.650319, shuffled=0.660587).
+  - cache_size=1.00%, policy=Sieve: NORMAL is 1.81% lower than SHUFFLED (normal=0.653330, shuffled=0.665400).
+  - cache_size=1.00%, policy=WTinyLFU: NORMAL is 5.01% higher than SHUFFLED (normal=0.708357, shuffled=0.674570).
+  - cache_size=10.00%, policy=ARC: NORMAL is 0.06% lower than SHUFFLED (normal=0.650102, shuffled=0.650493).
+  - cache_size=10.00%, policy=LIRS: NORMAL is 0.44% lower than SHUFFLED (normal=0.637091, shuffled=0.639915).
+  - cache_size=10.00%, policy=Random: NORMAL is 0.32% lower than SHUFFLED (normal=0.660166, shuffled=0.662262).
+  - cache_size=10.00%, policy=SLRU: NORMAL is 0.39% lower than SHUFFLED (normal=0.650650, shuffled=0.653188).
+  - cache_size=10.00%, policy=Sieve: NORMAL is 0.06% lower than SHUFFLED (normal=0.650105, shuffled=0.650498).
+  - cache_size=10.00%, policy=WTinyLFU: NORMAL is 2.77% higher than SHUFFLED (normal=0.679812, shuffled=0.661460).
+  - cache_size=25.00%, policy=ARC: NORMAL is 0.02% lower than SHUFFLED (normal=0.648863, shuffled=0.648977).
+  - cache_size=25.00%, policy=LIRS: NORMAL is 0.73% lower than SHUFFLED (normal=0.633237, shuffled=0.637914).
+  - cache_size=25.00%, policy=Random: NORMAL is 0.12% lower than SHUFFLED (normal=0.654872, shuffled=0.655642).
+  - cache_size=25.00%, policy=SLRU: NORMAL is 0.05% higher than SHUFFLED (normal=0.652193, shuffled=0.651850).
+  - cache_size=25.00%, policy=Sieve: NORMAL is 0.02% lower than SHUFFLED (normal=0.648864, shuffled=0.648977).
+  - cache_size=25.00%, policy=WTinyLFU: NORMAL is 0.50% lower than SHUFFLED (normal=0.657105, shuffled=0.660398).
+  - cache_size=50.00%, policy=ARC: NORMAL is 0.01% higher than SHUFFLED (normal=0.647420, shuffled=0.647330).
+  - cache_size=50.00%, policy=LIRS: NORMAL is 0.56% lower than SHUFFLED (normal=0.631493, shuffled=0.635075).
+  - cache_size=50.00%, policy=Random: NORMAL is 0.03% lower than SHUFFLED (normal=0.645034, shuffled=0.645240).
+  - cache_size=50.00%, policy=SLRU: NORMAL is 0.01% lower than SHUFFLED (normal=0.650301, shuffled=0.650353).
+  - cache_size=50.00%, policy=Sieve: NORMAL is 0.01% higher than SHUFFLED (normal=0.647420, shuffled=0.647330).
+  - cache_size=50.00%, policy=WTinyLFU: NORMAL is 0.52% lower than SHUFFLED (normal=0.633213, shuffled=0.636545).
+
+  Average by cache size
+  - cache_size=1.00%: NORMAL is 0.51% lower than SHUFFLED (normal=0.664875, shuffled=0.668276).
+  - cache_size=10.00%: NORMAL is 0.26% higher than SHUFFLED (normal=0.654654, shuffled=0.652969).
+  - cache_size=25.00%: NORMAL is 0.22% lower than SHUFFLED (normal=0.649189, shuffled=0.650626).
+  - cache_size=50.00%: NORMAL is 0.18% lower than SHUFFLED (normal=0.642480, shuffled=0.643645).
+
+  Average by eviction policy
+  - policy=ARC: NORMAL is 0.47% lower than SHUFFLED (normal=0.649922, shuffled=0.653010).
+  - policy=LIRS: NORMAL is 0.74% lower than SHUFFLED (normal=0.638282, shuffled=0.643017).
+  - policy=Random: NORMAL is 0.57% lower than SHUFFLED (normal=0.658176, shuffled=0.661961).
+  - policy=SLRU: NORMAL is 0.48% lower than SHUFFLED (normal=0.650866, shuffled=0.653994).
+  - policy=Sieve: NORMAL is 0.48% lower than SHUFFLED (normal=0.649930, shuffled=0.653051).
+  - policy=WTinyLFU: NORMAL is 1.73% higher than SHUFFLED (normal=0.669622, shuffled=0.658243).
+
+4) Most Significant req_miss_ratio Differences
+  - By cache size + policy: cache_size=1.00%, policy=WTinyLFU
+      - cache_size=1.00%, policy=WTinyLFU: NORMAL is 5.01% higher than SHUFFLED (normal=0.708357, shuffled=0.674570).
+  - By cache size only: cache_size=1.00%
+      - cache_size=1.00%: NORMAL is 0.51% lower than SHUFFLED (normal=0.664875, shuffled=0.668276).
+  - By eviction policy only: policy=WTinyLFU
+      - policy=WTinyLFU: NORMAL is 1.73% higher than SHUFFLED (normal=0.669622, shuffled=0.658243).
+
+5) Zipf
+Zipf value: 2.283324
