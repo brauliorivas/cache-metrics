@@ -1,41 +1,41 @@
 Stack Distance Summary:
-SummaryStats(min=np.float64(1.0), q1=np.float64(1.0), q2=np.float64(3.0), q3=np.float64(9913.0), max=np.float64(3298435.0), skewness=np.float64(4.722147045332286)) 
+SummaryStats(min=np.float64(1.0), q1=np.float64(1.0), q2=np.float64(6.0), q3=np.float64(26743.0), max=np.float64(6546890.0), skewness=np.float64(3.4979180556395195)) 
 
 Working Set Summary (ws_size=10.0%):
-SummaryStats(min=np.float64(941.0), q1=np.float64(1781.0), q2=np.float64(1841.0), q3=np.float64(1896.0), max=np.float64(2950.0), skewness=np.float64(3.5431981535426664)) 
+SummaryStats(min=np.float64(2206.0), q1=np.float64(3471.0), q2=np.float64(3592.0), q3=np.float64(3742.0), max=np.float64(4232.0), skewness=np.float64(-0.10943541122405244)) 
 
 Working Set Summary (ws_size=100%):
-SummaryStats(min=np.float64(14159.0), q1=np.float64(15939.0), q2=np.float64(16575.0), q3=np.float64(17095.0), max=np.float64(24262.0), skewness=np.float64(2.830138985292999)) 
+SummaryStats(min=np.float64(27131.0), q1=np.float64(30635.0), q2=np.float64(31983.0), q3=np.float64(33510.0), max=np.float64(38059.0), skewness=np.float64(0.4208836368604935)) 
 
 Working Set Summary (ws_size=1000%):
-SummaryStats(min=np.float64(127087.0), q1=np.float64(137285.0), q2=np.float64(140924.0), q3=np.float64(143837.0), max=np.float64(169585.0), skewness=np.float64(1.3084468136771208)) 
+SummaryStats(min=np.float64(245357.0), q1=np.float64(263853.0), q2=np.float64(271951.0), q3=np.float64(296847.0), max=np.float64(333862.0), skewness=np.float64(0.7851878395081723)) 
 
-Zipf Alpha: 2.0662635129812363
+Zipf Alpha: 2.057735768517949
 
-Cardinality: 3345405
+Cardinality: 6555359
 
 Miss Ratios:
-Sieve (cache_size=1.0%): Req Miss Ratio=0.4463, Byte Miss Ratio=0.4446
-Sieve (cache_size=10.0%): Req Miss Ratio=0.3757, Byte Miss Ratio=0.3564
-Sieve (cache_size=25.0%): Req Miss Ratio=0.3528, Byte Miss Ratio=0.3309
-Sieve (cache_size=50.0%): Req Miss Ratio=0.3388, Byte Miss Ratio=0.3115
-WTinyLFU (cache_size=1.0%): Req Miss Ratio=0.4374, Byte Miss Ratio=0.4409
-WTinyLFU (cache_size=10.0%): Req Miss Ratio=0.3897, Byte Miss Ratio=0.3780
-WTinyLFU (cache_size=25.0%): Req Miss Ratio=0.3682, Byte Miss Ratio=0.3479
-WTinyLFU (cache_size=50.0%): Req Miss Ratio=0.3482, Byte Miss Ratio=0.3210
-LIRS (cache_size=1.0%): Req Miss Ratio=0.4393, Byte Miss Ratio=0.4475
-LIRS (cache_size=10.0%): Req Miss Ratio=0.3822, Byte Miss Ratio=0.3734
-LIRS (cache_size=25.0%): Req Miss Ratio=0.3581, Byte Miss Ratio=0.3424
-LIRS (cache_size=50.0%): Req Miss Ratio=0.3431, Byte Miss Ratio=0.3183
-ARC (cache_size=1.0%): Req Miss Ratio=0.4400, Byte Miss Ratio=0.4440
-ARC (cache_size=10.0%): Req Miss Ratio=0.3879, Byte Miss Ratio=0.3767
-ARC (cache_size=25.0%): Req Miss Ratio=0.3580, Byte Miss Ratio=0.3358
-ARC (cache_size=50.0%): Req Miss Ratio=0.3387, Byte Miss Ratio=0.3114
-SLRU (cache_size=1.0%): Req Miss Ratio=0.4383, Byte Miss Ratio=0.4435
-SLRU (cache_size=10.0%): Req Miss Ratio=0.3752, Byte Miss Ratio=0.3585
-SLRU (cache_size=25.0%): Req Miss Ratio=0.3543, Byte Miss Ratio=0.3310
-SLRU (cache_size=50.0%): Req Miss Ratio=0.3405, Byte Miss Ratio=0.3117
-Random (cache_size=1.0%): Req Miss Ratio=0.4779, Byte Miss Ratio=0.4859
-Random (cache_size=10.0%): Req Miss Ratio=0.4004, Byte Miss Ratio=0.3863
-Random (cache_size=25.0%): Req Miss Ratio=0.3720, Byte Miss Ratio=0.3497
-Random (cache_size=50.0%): Req Miss Ratio=0.3482, Byte Miss Ratio=0.3195
+Sieve (cache_size=1.0%): Req Miss Ratio=0.4354, Byte Miss Ratio=0.4255
+Sieve (cache_size=10.0%): Req Miss Ratio=0.3727, Byte Miss Ratio=0.3420
+Sieve (cache_size=25.0%): Req Miss Ratio=0.3395, Byte Miss Ratio=0.3073
+Sieve (cache_size=50.0%): Req Miss Ratio=0.3113, Byte Miss Ratio=0.2755
+WTinyLFU (cache_size=1.0%): Req Miss Ratio=0.4314, Byte Miss Ratio=0.4227
+WTinyLFU (cache_size=10.0%): Req Miss Ratio=0.3786, Byte Miss Ratio=0.3553
+WTinyLFU (cache_size=25.0%): Req Miss Ratio=0.3491, Byte Miss Ratio=0.3173
+WTinyLFU (cache_size=50.0%): Req Miss Ratio=0.3178, Byte Miss Ratio=0.2790
+LIRS (cache_size=1.0%): Req Miss Ratio=0.4354, Byte Miss Ratio=0.4336
+LIRS (cache_size=10.0%): Req Miss Ratio=0.3733, Byte Miss Ratio=0.3538
+LIRS (cache_size=25.0%): Req Miss Ratio=0.3375, Byte Miss Ratio=0.3136
+LIRS (cache_size=50.0%): Req Miss Ratio=0.3113, Byte Miss Ratio=0.2774
+ARC (cache_size=1.0%): Req Miss Ratio=0.4336, Byte Miss Ratio=0.4277
+ARC (cache_size=10.0%): Req Miss Ratio=0.3799, Byte Miss Ratio=0.3597
+ARC (cache_size=25.0%): Req Miss Ratio=0.3405, Byte Miss Ratio=0.3140
+ARC (cache_size=50.0%): Req Miss Ratio=0.3109, Byte Miss Ratio=0.2749
+SLRU (cache_size=1.0%): Req Miss Ratio=0.4332, Byte Miss Ratio=0.4280
+SLRU (cache_size=10.0%): Req Miss Ratio=0.3715, Byte Miss Ratio=0.3431
+SLRU (cache_size=25.0%): Req Miss Ratio=0.3409, Byte Miss Ratio=0.3085
+SLRU (cache_size=50.0%): Req Miss Ratio=0.3157, Byte Miss Ratio=0.2760
+Random (cache_size=1.0%): Req Miss Ratio=0.4658, Byte Miss Ratio=0.4640
+Random (cache_size=10.0%): Req Miss Ratio=0.3963, Byte Miss Ratio=0.3706
+Random (cache_size=25.0%): Req Miss Ratio=0.3610, Byte Miss Ratio=0.3264
+Random (cache_size=50.0%): Req Miss Ratio=0.3250, Byte Miss Ratio=0.2839

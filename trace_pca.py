@@ -17,7 +17,7 @@ TRACES = {
     "cluster34": "Type A",
     "msr_usr_1": "Type B",
     "cluster45": "Type B",
-    "202401_meta_kv": "Type B",
+    "202401_kv_traces_all_sort": "Type B",
     "wiki_2019t": "Type B",
 }
 
