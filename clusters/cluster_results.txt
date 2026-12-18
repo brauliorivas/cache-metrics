@@ -1,0 +1,109 @@
+Clustering the normal trace reports
+
+8 traces · 19 varying metrics
+A/B labels are used only to score agreement after fitting.
+Stability counts leave-one-out refits that preserve the remaining memberships.
+Each refit repeats preprocessing and clustering, plus PCA for the PCA-based fits.
+
+Feature selection
+  stack_distance  q1, q2, q3
+  working_set  10.0% q1, 10.0% q2, 10.0% q3, 100% q1, 100% q2, 100% q3, 1000% q1, 1000% q2, 1000% q3
+  frequency  zipf_alpha
+  cache_misses  LIRS (cache_size=10.0%) byte, LIRS (cache_size=50.0%) byte, SLRU (cache_size=10.0%) byte, SLRU (cache_size=50.0%) byte, Random (cache_size=10.0%) byte, Random (cache_size=50.0%) byte
+
+Full input · all 19 preprocessed metrics
+K-means and Ward fit the full metric matrix. The image shows their assignments on PC1 and PC2.
+
+K-means
+  Silhouette             0.326
+  Adjusted Rand index    -0.082
+  Label agreement        5/8
+  Stable refits          6/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1, wiki_2019t
+  Group 2                cluster34, cluster45, 202401_meta_kv
+  Grouping changed when omitted  msr_web_2, 202401_meta_kv
+
+Ward
+  Silhouette             0.326
+  Adjusted Rand index    -0.082
+  Label agreement        5/8
+  Stable refits          6/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1, wiki_2019t
+  Group 2                cluster34, cluster45, 202401_meta_kv
+  Grouping changed when omitted  msr_proj_2, cluster34
+
+First 2 PCs explain 88.7% of variance.
+
+K-means
+  Silhouette             0.391
+  Adjusted Rand index    -0.082
+  Label agreement        5/8
+  Stable refits          6/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1, wiki_2019t
+  Group 2                cluster34, cluster45, 202401_meta_kv
+  Grouping changed when omitted  msr_web_2, 202401_meta_kv
+
+Ward
+  Silhouette             0.391
+  Adjusted Rand index    -0.082
+  Label agreement        5/8
+  Stable refits          6/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1, wiki_2019t
+  Group 2                cluster34, cluster45, 202401_meta_kv
+  Grouping changed when omitted  msr_proj_2, cluster34
+
+Average
+  Silhouette             0.274
+  Adjusted Rand index    0.000
+  Label agreement        5/8
+  Stable refits          4/8
+  Group 1                msr_src1_1, msr_web_2, cluster34, msr_usr_1, cluster45, 202401_meta_kv, wiki_2019t
+  Group 2                msr_proj_2
+  Grouping changed when omitted  msr_proj_2, cluster34, cluster45, wiki_2019t
+
+Complete
+  Silhouette             0.391
+  Adjusted Rand index    -0.082
+  Label agreement        5/8
+  Stable refits          5/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1, wiki_2019t
+  Group 2                cluster34, cluster45, 202401_meta_kv
+  Grouping changed when omitted  msr_proj_2, cluster34, 202401_meta_kv
+
+First 3 PCs explain 94.1% of variance.
+
+K-means
+  Silhouette             0.354
+  Adjusted Rand index    -0.082
+  Label agreement        5/8
+  Stable refits          5/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1, wiki_2019t
+  Group 2                cluster34, cluster45, 202401_meta_kv
+  Grouping changed when omitted  msr_web_2, msr_proj_2, 202401_meta_kv
+
+Ward
+  Silhouette             0.344
+  Adjusted Rand index    0.125
+  Label agreement        6/8
+  Stable refits          5/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1
+  Group 2                cluster34, cluster45, 202401_meta_kv, wiki_2019t
+  Grouping changed when omitted  msr_src1_1, msr_web_2, cluster45
+
+Average
+  Silhouette             0.344
+  Adjusted Rand index    0.125
+  Label agreement        6/8
+  Stable refits          4/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1
+  Group 2                cluster34, cluster45, 202401_meta_kv, wiki_2019t
+  Grouping changed when omitted  msr_src1_1, msr_web_2, msr_usr_1, cluster45
+
+Complete
+  Silhouette             0.344
+  Adjusted Rand index    0.125
+  Label agreement        6/8
+  Stable refits          3/8
+  Group 1                msr_src1_1, msr_web_2, msr_proj_2, msr_usr_1
+  Group 2                cluster34, cluster45, 202401_meta_kv, wiki_2019t
+  Grouping changed when omitted  msr_src1_1, msr_web_2, msr_proj_2, cluster45, 202401_meta_kv
